@@ -45,15 +45,6 @@ Projeto desenvolvido para praticar HTML e CSS por meio da recriação da interfa
 
 ---
 
-## 📈 Estatísticas
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Maria-eduarda-loreta&show_icons=true&theme=transparent&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maria-eduarda-loreta&layout=compact&theme=transparent&hide_border=true"/>
-</p>
-
----
-
 ## 📫 Vamos nos conectar?
 
 - 💼 LinkedIn: **https://www.linkedin.com/in/maria-eduarda-loreta-silva-santos-212906220/**
