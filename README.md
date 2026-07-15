@@ -34,8 +34,13 @@ Projeto desenvolvido para praticar HTML e CSS por meio da recriação da interfa
 
 ## 🛠️ Tecnologias
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,kotlin,html,css,js,mysql,git,github,vscode,figma" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,kotlin,html,css,js,mysql,figma" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 </p>
 
 ---
