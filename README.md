@@ -47,7 +47,7 @@ Projeto desenvolvido para praticar HTML e CSS por meio da recriação da interfa
 
 ## 📫 Vamos nos conectar?
 
-- 💼 LinkedIn: **https://www.linkedin.com/in/maria-eduarda-loreta-silva-santos-212906220/**
+- 💼 LinkedIn: **https://www.linkedin.com/in/maria-eduarda-loreta-silva-santos**
 - 📧 Email: **eduardaloreta2206@gmail.com**
 
 ---
